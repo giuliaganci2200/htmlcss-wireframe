@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevFest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <main class="container">
+        <header class="hero-card">
+            <h1>DevFest 2026</h1>
+            <p class="hero-subtitle"><em>Una giornata dedicata al mondo della tecnologia</em></p>
+            <div class="gallery-grid gallery-3">
+                <img src="img/keynote.jpg" alt="Ragazzi che seguono la conferenza">
+                <img src="img/laboratorio.jpg" alt="Ragazzi che dicutono durante il workshop">
+                <img src="img/sala-conferenze.jpg" alt="Sala conferenza">
+            </div>
+
+            <h4 class="hero-badge">Sabato 12 dicembre 2026 &#8212; Milano</h4>
+            <p class="hero-description">Una giornata per scoprire nuove tecnologie, partecipare a workshop e incontrare
+                altri sviluppatori.</p>
+        </header>
+        <hr>
+        <section class="card">
+            <h2>Programma della giornata</h2>
+            <table>
+                <tr>
+                    <th>Orario</th>
+                    <th>Attività</th>
+                    <th>Sala</th>
+                </tr>
+                <tr>
+                    <td>09:00</td>
+                    <td>Keynote di apertura</td>
+                    <td>Main Stage</td>
+                </tr>
+                <tr>
+                    <td>10:30</td>
+                    <td>Introduzione al Web</td>
+                    <td>Sala A</td>
+                </tr>
+                <tr>
+                    <td>14:00</td>
+                    <td>Workshop di HTML</td>
+                    <td>Sala B</td>
+                </tr>
+                <tr>
+                    <td>16:00</td>
+                    <td>Intelligenza artificiale</td>
+                    <td>Main Stage</td>
+                </tr>
+            </table>
+        </section>
+
+        <hr>
+        <section class="card">
+            <h2>La mia checklist</h2>
+            <ul class="checklist">
+                <li>Acquistare il Biglietto &#8212 &#10003 </li>
+                <li>Prenotare il treno &#8212 &#10003</li>
+                <li>Preparare il computer &#8212 &#10007</li>
+                <li>Iscriversi al Workshop &#8212 &#10007</li>
+            </ul>
+        </section>
+        <hr>
+        <section class="card">
+            <h2>Budget previsto</h2>
+            <table>
+                <tr>
+                    <th>Descrizione</th>
+                    <th>Costo</th>
+                </tr>
+                <tr>
+                    <td>Biglietto evento</td>
+                    <td>35€</td>
+                </tr>
+                <tr>
+                    <td>Trasporto</td>
+                    <td>20€</td>
+                </tr>
+                <tr>
+                    <td>Pranzo</td>
+                    <td>15€</td>
+                </tr>
+                <tr class="budget-total">
+                    <th>Totale</th>
+                    <td><strong>70€</strong></td>
+                </tr>
+            </table>
+        </section>
+        <hr>
+        <section class="card">
+            <h2>Informazioni utili</h2>
+            <div class="info-grid">
+                <div class="info-box">
+                    <h3>Cosa portare</h3>
+                    <ul>
+                        <li>Computer portatile</li>
+                        <li>Caricabatterie</li>
+                        <li>Documento d'identità</li>
+                    </ul>
+                </div>
+                <div class="info-box">
+                    <h3>Argomenti della conferenza</h3>
+                    <ul>
+                        <li>Web Development</li>
+                        <li>Intelligenza artificiale</li>
+                        <li>Cybersecurity</li>
+                    </ul>
+                </div>
+                <div class="info-box">
+                    <h3>Risorse per prepararsi</h3>
+                    <ul>
+                        <li><a href="https://developer.mozilla.org/en-US/">MDN Web Docs</a></li>
+                        <li><a href="https://github.com">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <hr>
+        <section class="card">
+            <h2>Immagini dell'evento</h2>
+            <div class="gallery-grid gallery-2">
+                <img src="img/networking.jpg" alt="Ragazzi che fanno networking">
+                <img src="img/workshop.jpg" alt="Ragazzi che fanno networking">
+            </div>
+        </section>
+        <hr>
+        <footer>
+            <div class="footer-cta">
+                <button type="button" id="contactOpenBtn" class="contact-cta-btn">Contattaci</button>
+            </div>
+            <p>Pagina realizzata da Giulia Ganci &#8212; 2026</p>
+            <p>Evento immagiario a scopo didattico. Illustrazioni generate con IA.</p>
+        </footer>
+    </main>
+
+    <div class="modal-overlay" id="contactModal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+        <div class="modal-card">
+            <button type="button" class="modal-close" id="contactCloseBtn" aria-label="Chiudi finestra">&times;</button>
+            <h2 id="contactModalTitle">Contattaci</h2>
+            <p class="modal-subtitle">Hai domande su DevFest 2026? Scrivici un messaggio.</p>
+            <form id="contactForm" class="contact-form">
+                <label class="form-field">
+                    <span>Nome</span>
+                    <input type="text" id="contactName" required placeholder="Il tuo nome">
+                </label>
+                <label class="form-field">
+                    <span>Email</span>
+                    <input type="email" id="contactEmail" required placeholder="nome@esempio.it">
+                </label>
+                <label class="form-field">
+                    <span>Messaggio</span>
+                    <textarea id="contactMessage" rows="4" required placeholder="Scrivi qui il tuo messaggio..."></textarea>
+                </label>
+                <button type="submit" class="contact-submit-btn">Invia messaggio</button>
+            </form>
+            <div id="contactFeedback" class="contact-feedback" hidden></div>
+        </div>
+    </div>
+</body>
+
+</html>
