@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevFest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="hero-banner">
+        <div class="hero-inner">
+            <h1>DevFest 2026</h1>
+            <p class="hero-subtitle"><em>Una giornata dedicata al mondo della tecnologia</em></p>
+            <div class="hero-gallery-wrap">
+                <button type="button" class="hero-nav-btn hero-prev" aria-label="Immagine precedente">&#8249;</button>
+                <div class="gallery-grid gallery-3 fade-right" id="heroGallery">
+                    <img src="../img/keynote.jpg" alt="Ragazzi che seguono la conferenza">
+                    <img src="../img/laboratorio.jpg" alt="Ragazzi che dicutono durante il workshop">
+                    <img src="../img/sala-conferenze.jpg" alt="Sala conferenza">
+                </div>
+                <button type="button" class="hero-nav-btn hero-next" aria-label="Immagine successiva">&#8250;</button>
+            </div>
+
+            <h4 class="hero-badge">Sabato 12 dicembre 2026 &#8212; Milano</h4>
+            <p class="hero-description">Una giornata per scoprire nuove tecnologie, partecipare a workshop e incontrare
+                altri sviluppatori.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <hr>
+        <section class="card">
+            <h2>Programma della giornata</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Orario</th>
+                            <th>Attività</th>
+                            <th>Sala</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="time-cell">09:00</td>
+                            <td>Keynote di apertura</td>
+                            <td><button type="button" class="room-badge room-btn" data-room="Main Stage">Main
+                                    Stage</button></td>
+                        </tr>
+                        <tr>
+                            <td class="time-cell">10:30</td>
+                            <td>Introduzione al Web</td>
+                            <td><button type="button" class="room-badge room-btn" data-room="Sala A">Sala A</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-cell">14:00</td>
+                            <td>Workshop di HTML</td>
+                            <td><button type="button" class="room-badge room-btn" data-room="Sala B">Sala B</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="time-cell">16:00</td>
+                            <td>Intelligenza artificiale</td>
+                            <td><button type="button" class="room-badge room-btn" data-room="Main Stage">Main
+                                    Stage</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <hr>
+        <section class="card">
+            <h2>La mia checklist</h2>
+            <ul class="checklist">
+                <li class="check-done" role="button" tabindex="0" aria-pressed="true">
+                    <span>Acquistare il Biglietto</span>
+                    <span class="status-pill">&#10003; Completato</span>
+                </li>
+                <li class="check-done" role="button" tabindex="0" aria-pressed="true">
+                    <span>Prenotare il treno</span>
+                    <span class="status-pill">&#10003; Completato</span>
+                </li>
+                <li class="check-todo" role="button" tabindex="0" aria-pressed="false">
+                    <span>Preparare il computer</span>
+                    <span class="status-pill">&#10007; Da fare</span>
+                </li>
+                <li class="check-todo" role="button" tabindex="0" aria-pressed="false">
+                    <span>Iscriversi al Workshop</span>
+                    <span class="status-pill">&#10007; Da fare</span>
+                </li>
+            </ul>
+        </section>
+
+        <hr>
+        <section class="card">
+            <h2>Budget previsto</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Descrizione</th>
+                            <th class="amount-header">Costo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Biglietto evento</td>
+                            <td class="amount-cell">35€</td>
+                        </tr>
+                        <tr>
+                            <td>Trasporto</td>
+                            <td class="amount-cell">20€</td>
+                        </tr>
+                        <tr>
+                            <td>Pranzo</td>
+                            <td class="amount-cell">15€</td>
+                        </tr>
+                        <tr class="budget-total">
+                            <th>Totale</th>
+                            <td class="amount-cell"><strong>70€</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <hr>
+        <section class="card">
+            <h2>Informazioni utili</h2>
+            <div class="info-grid">
+                <div class="info-box">
+                    <h3>Cosa portare</h3>
+                    <ul>
+                        <li>Computer portatile</li>
+                        <li>Caricabatterie</li>
+                        <li>Documento d'identità</li>
+                    </ul>
+                </div>
+                <div class="info-box">
+                    <h3>Argomenti della conferenza</h3>
+                    <ul>
+                        <li>Web Development</li>
+                        <li>Intelligenza artificiale</li>
+                        <li>Cybersecurity</li>
+                    </ul>
+                </div>
+                <div class="info-box">
+                    <h3>Risorse per prepararsi</h3>
+                    <ul>
+                        <li><a href="https://developer.mozilla.org/en-US/">MDN Web Docs</a></li>
+                        <li><a href="https://github.com">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+        <section class="card">
+            <h2>Immagini dell'evento</h2>
+            <div class="gallery-grid gallery-2">
+                <img src="../img/networking.jpg" alt="Ragazzi che fanno networking">
+                <img src="../img/workshop.jpg" alt="Ragazzi che fanno networking">
+            </div>
+        </section>
+
+        <div class="section-cta">
+            <button type="button" id="contactOpenBtn" class="contact-cta-btn">Contattaci</button>
+        </div>
+
+        <hr>
+        <footer>
+            <p>Pagina realizzata da Giulia Ganci &#8212; 2026</p>
+            <p>Evento immagiario a scopo didattico. Illustrazioni generate con IA.</p>
+        </footer>
+    </main>
+
+    <div class="modal-overlay" id="contactModal" hidden aria-hidden="true" role="dialog" aria-modal="true"
+        aria-labelledby="contactModalTitle">
+        <div class="modal-card">
+            <button type="button" class="modal-close" id="contactCloseBtn" aria-label="Chiudi finestra">&times;</button>
+            <h2 id="contactModalTitle">Contattaci</h2>
+            <p class="modal-subtitle">Hai domande su DevFest 2026? Scrivici un messaggio.</p>
+            <form id="contactForm" class="contact-form">
+                <label class="form-field">
+                    <span>Nome e Cognome</span>
+                    <input type="text" id="contactFullName" required placeholder="Mario Rossi">
+                </label>
+                <label class="form-field">
+                    <span>Email</span>
+                    <input type="email" id="contactEmail" required placeholder="mario.rossi@esempio.it">
+                </label>
+                <label class="form-field">
+                    <span>Messaggio</span>
+                    <textarea id="contactMessage" rows="4" required
+                        placeholder="Scrivi qui il tuo messaggio..."></textarea>
+                </label>
+                <button type="submit" class="contact-submit-btn">Invia messaggio</button>
+            </form>
+            <div id="contactFeedback" class="contact-feedback" hidden></div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="mapModal" hidden aria-hidden="true" role="dialog" aria-modal="true"
+        aria-labelledby="mapModalTitle">
+        <div class="modal-card modal-map-card">
+            <button type="button" class="modal-close" id="mapCloseBtn" aria-label="Chiudi piantina">&times;</button>
+            <h2 id="mapModalTitle">Piantina della venue</h2>
+            <p class="modal-subtitle" id="mapDirections"></p>
+
+            <div class="venue-map" aria-label="Piantina geometrica delle sale">
+                <svg viewBox="0 0 600 360" class="blueprint-svg" role="img" aria-label="Planimetria geometrica DevFest 2026">
+                    <defs>
+                        <pattern id="bpGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+                            <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(116,163,255,0.08)" stroke-width="1"/>
+                        </pattern>
+                    </defs>
+
+                    <!-- Sfondo griglia blueprint -->
+                    <rect x="20" y="20" width="560" height="320" rx="8" fill="url(#bpGrid)" class="svg-perimeter"/>
+
+                    <!-- Stanze interattive -->
+                    <g class="svg-room" data-room="Main Stage" tabindex="0" role="button" aria-label="Seleziona Main Stage">
+                        <rect x="20" y="20" width="320" height="180" class="svg-room-fill"/>
+                        <!-- Palco geometrico e file sedute -->
+                        <rect x="100" y="34" width="160" height="26" rx="4" class="svg-furniture"/>
+                        <line x1="75" y1="84" x2="285" y2="84" class="svg-furniture-line"/>
+                        <line x1="65" y1="104" x2="295" y2="104" class="svg-furniture-line"/>
+                        <line x1="75" y1="124" x2="285" y2="124" class="svg-furniture-line"/>
+                        <text x="180" y="156" text-anchor="middle" class="svg-label">MAIN STAGE</text>
+                        <text x="180" y="174" text-anchor="middle" class="svg-sublabel">Area Centrale</text>
+                    </g>
+
+                    <g class="svg-room" data-room="Sala A" tabindex="0" role="button" aria-label="Seleziona Sala A">
+                        <rect x="340" y="20" width="240" height="180" class="svg-room-fill"/>
+                        <!-- Postazioni geometriche -->
+                        <rect x="372" y="46" width="68" height="26" rx="3" class="svg-furniture"/>
+                        <rect x="480" y="46" width="68" height="26" rx="3" class="svg-furniture"/>
+                        <rect x="372" y="92" width="68" height="26" rx="3" class="svg-furniture"/>
+                        <rect x="480" y="92" width="68" height="26" rx="3" class="svg-furniture"/>
+                        <text x="460" y="156" text-anchor="middle" class="svg-label">SALA A</text>
+                        <text x="460" y="174" text-anchor="middle" class="svg-sublabel">Ala Est</text>
+                    </g>
+
+                    <g class="svg-room" data-room="Sala B" tabindex="0" role="button" aria-label="Seleziona Sala B">
+                        <rect x="340" y="240" width="240" height="100" class="svg-room-fill"/>
+                        <!-- Banchi laboratorio -->
+                        <rect x="366" y="294" width="80" height="20" rx="3" class="svg-furniture"/>
+                        <rect x="474" y="294" width="80" height="20" rx="3" class="svg-furniture"/>
+                        <text x="460" y="272" text-anchor="middle" class="svg-label">SALA B</text>
+                        <text x="460" y="286" text-anchor="middle" class="svg-sublabel">Ala Ovest</text>
+                    </g>
+
+                    <!-- Zone comuni -->
+                    <rect x="20" y="240" width="140" height="100" class="svg-zone-fill"/>
+                    <text x="90" y="294" text-anchor="middle" class="svg-zone-label">INGRESSO</text>
+
+                    <rect x="160" y="240" width="180" height="100" class="svg-zone-fill"/>
+                    <circle cx="205" cy="274" r="10" class="svg-furniture"/>
+                    <circle cx="250" cy="274" r="10" class="svg-furniture"/>
+                    <circle cx="295" cy="274" r="10" class="svg-furniture"/>
+                    <text x="250" y="314" text-anchor="middle" class="svg-zone-label">NETWORKING</text>
+
+                    <!-- Muri divisori e porte ad arco -->
+                    <line x1="340" y1="20" x2="340" y2="200" class="svg-wall"/>
+                    <line x1="340" y1="240" x2="340" y2="340" class="svg-wall"/>
+                    <line x1="160" y1="240" x2="160" y2="340" class="svg-wall"/>
+                    <!-- Parete corridoio superiore con aperture porte -->
+                    <line x1="20" y1="200" x2="160" y2="200" class="svg-wall"/>
+                    <line x1="200" y1="200" x2="440" y2="200" class="svg-wall"/>
+                    <line x1="480" y1="200" x2="580" y2="200" class="svg-wall"/>
+                    <!-- Parete corridoio inferiore con aperture porte -->
+                    <line x1="20" y1="240" x2="65" y2="240" class="svg-wall"/>
+                    <line x1="105" y1="240" x2="440" y2="240" class="svg-wall"/>
+                    <line x1="480" y1="240" x2="580" y2="240" class="svg-wall"/>
+
+                    <!-- Archi porte -->
+                    <path d="M 160 200 A 40 40 0 0 1 200 160 L 200 200" class="svg-door"/>
+                    <path d="M 440 200 A 40 40 0 0 1 480 160 L 480 200" class="svg-door"/>
+                    <path d="M 440 240 A 40 40 0 0 0 480 280 L 480 240" class="svg-door"/>
+
+                    <!-- Percorsi dinamici dall'ingresso -->
+                    <path d="M 85 330 L 85 220 L 180 220 L 180 185" class="svg-route" data-route="Main Stage"/>
+                    <path d="M 85 330 L 85 220 L 460 220 L 460 185" class="svg-route" data-route="Sala A"/>
+                    <path d="M 85 330 L 85 220 L 460 220 L 460 255" class="svg-route" data-route="Sala B"/>
+
+                    <!-- Punto di partenza Ingresso -->
+                    <circle cx="85" cy="330" r="5" class="svg-start-dot"/>
+                </svg>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
