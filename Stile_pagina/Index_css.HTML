@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevFest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="hero-banner">
+        <div class="hero-inner">
+            <h1>DevFest 2026</h1>
+            <p class="hero-subtitle"><em>Una giornata dedicata al mondo della tecnologia</em></p>
+            <div class="hero-gallery-wrap">
+                <button type="button" class="hero-nav-btn hero-prev" aria-label="Immagine precedente">&#8249;</button>
+                <div class="gallery-grid gallery-3 fade-right" id="heroGallery">
+                    <img src="../img/keynote.jpg" alt="Ragazzi che seguono la conferenza">
+                    <img src="../img/laboratorio.jpg" alt="Ragazzi che dicutono durante il workshop">
+                    <img src="../img/sala-conferenze.jpg" alt="Sala conferenza">
+                </div>
+                <button type="button" class="hero-nav-btn hero-next" aria-label="Immagine successiva">&#8250;</button>
+            </div>
+
+            <h4 class="hero-badge">Sabato 12 dicembre 2026 &#8212; Milano</h4>
+            <p class="hero-description">Una giornata per scoprire nuove tecnologie, partecipare a workshop e incontrare
+                altri sviluppatori.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <hr>
+        <section class="card">
+            <h2>Programma della giornata</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Orario</th>
+                            <th>Attività</th>
+                            <th>Sala</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="time-cell">09:00</td>
+                            <td>Keynote di apertura</td>
+                            <td><span class="room-badge">Main Stage</span></td>
+                        </tr>
+                        <tr>
+                            <td class="time-cell">10:30</td>
+                            <td>Introduzione al Web</td>
+                            <td><span class="room-badge">Sala A</span></td>
+                        </tr>
+                        <tr>
+                            <td class="time-cell">14:00</td>
+                            <td>Workshop di HTML</td>
+                            <td><span class="room-badge">Sala B</span></td>
+                        </tr>
+                        <tr>
+                            <td class="time-cell">16:00</td>
+                            <td>Intelligenza artificiale</td>
+                            <td><span class="room-badge">Main Stage</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <hr>
+        <section class="card">
+            <h2>La mia checklist</h2>
+            <ul class="checklist">
+                <li class="check-done">
+                    <span>Acquistare il Biglietto</span>
+                    <span class="status-pill">&#10003; Completato</span>
+                </li>
+                <li class="check-done">
+                    <span>Prenotare il treno</span>
+                    <span class="status-pill">&#10003; Completato</span>
+                </li>
+                <li class="check-todo">
+                    <span>Preparare il computer</span>
+                    <span class="status-pill">&#10007; Da fare</span>
+                </li>
+                <li class="check-todo">
+                    <span>Iscriversi al Workshop</span>
+                    <span class="status-pill">&#10007; Da fare</span>
+                </li>
+            </ul>
+        </section>
+
+        <hr>
+        <section class="card">
+            <h2>Budget previsto</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Descrizione</th>
+                            <th class="amount-header">Costo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Biglietto evento</td>
+                            <td class="amount-cell">35€</td>
+                        </tr>
+                        <tr>
+                            <td>Trasporto</td>
+                            <td class="amount-cell">20€</td>
+                        </tr>
+                        <tr>
+                            <td>Pranzo</td>
+                            <td class="amount-cell">15€</td>
+                        </tr>
+                        <tr class="budget-total">
+                            <th>Totale</th>
+                            <td class="amount-cell"><strong>70€</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <hr>
+        <section class="card">
+            <h2>Informazioni utili</h2>
+            <div class="info-grid">
+                <div class="info-box">
+                    <h3>Cosa portare</h3>
+                    <ul>
+                        <li>Computer portatile</li>
+                        <li>Caricabatterie</li>
+                        <li>Documento d'identità</li>
+                    </ul>
+                </div>
+                <div class="info-box">
+                    <h3>Argomenti della conferenza</h3>
+                    <ul>
+                        <li>Web Development</li>
+                        <li>Intelligenza artificiale</li>
+                        <li>Cybersecurity</li>
+                    </ul>
+                </div>
+                <div class="info-box">
+                    <h3>Risorse per prepararsi</h3>
+                    <ul>
+                        <li><a href="https://developer.mozilla.org/en-US/">MDN Web Docs</a></li>
+                        <li><a href="https://github.com">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+        <section class="card">
+            <h2>Immagini dell'evento</h2>
+            <div class="gallery-grid gallery-2">
+                <img src="../img/networking.jpg" alt="Ragazzi che fanno networking">
+                <img src="../img/workshop.jpg" alt="Ragazzi che fanno networking">
+            </div>
+        </section>
+
+        <hr>
+        <footer>
+            <p>Pagina realizzata da Giulia Ganci &#8212; 2026</p>
+            <p>Evento immagiario a scopo didattico. Illustrazioni generate con IA.</p>
+        </footer>
+    </main>
+
+    <script>
+        (function () {
+            const gallery = document.getElementById('heroGallery');
+            const prevBtn = document.querySelector('.hero-prev');
+            const nextBtn = document.querySelector('.hero-next');
+            if (!gallery || !prevBtn || !nextBtn) return;
+
+            function getStep() {
+                const firstImg = gallery.querySelector('img');
+                return firstImg ? firstImg.offsetWidth + 20 : gallery.clientWidth * 0.6;
+            }
+
+            function updateFade() {
+                const maxScroll = gallery.scrollWidth - gallery.clientWidth;
+                gallery.classList.toggle('fade-left', gallery.scrollLeft > 12);
+                gallery.classList.toggle('fade-right', gallery.scrollLeft < maxScroll - 12);
+            }
+
+            prevBtn.addEventListener('click', () => {
+                if (gallery.scrollLeft <= 10) {
+                    gallery.scrollTo({ left: gallery.scrollWidth, behavior: 'smooth' });
+                } else {
+                    gallery.scrollBy({ left: -getStep(), behavior: 'smooth' });
+                }
+            });
+
+            nextBtn.addEventListener('click', () => {
+                if (gallery.scrollLeft + gallery.clientWidth >= gallery.scrollWidth - 10) {
+                    gallery.scrollTo({ left: 0, behavior: 'smooth' });
+                } else {
+                    gallery.scrollBy({ left: getStep(), behavior: 'smooth' });
+                }
+            });
+
+            gallery.addEventListener('scroll', updateFade, { passive: true });
+            window.addEventListener('resize', updateFade);
+            updateFade();
+        })();
+    </script>
+</body>
+
+</html>
